@@ -1,0 +1,15 @@
+# Dependency directory
+node_modules/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Output files (optional - if you want to regenerate them every time)
+# canada.txt
+# usa.txt
